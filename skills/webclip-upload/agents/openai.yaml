@@ -1,0 +1,4 @@
+interface:
+  display_name: "WebClip Upload"
+  short_description: "Publish and revise rich WebClip artifacts"
+  default_prompt: "Use $webclip-upload to publish this HTML or Markdown artifact and return its stable share link."

@@ -1,0 +1,35 @@
+services:
+  webclip:
+    image: ghcr.io/jadenjsj/webclip:latest
+    pull_policy: always
+    restart: unless-stopped
+    environment:
+      WEBCLIP_ADDR: ":8080"
+      WEBCLIP_BASE_PATH: "/"
+      WEBCLIP_DATA_DIR: "/data"
+      WEBCLIP_AUTO_UPDATE: "false"
+    volumes:
+      - webclip-data:/data
+
+  caddy:
+    image: caddy:2-alpine
+    pull_policy: always
+    restart: unless-stopped
+    depends_on:
+      webclip:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      WEBCLIP_SITE_ADDRESS: "${WEBCLIP_SITE_ADDRESS:-http://localhost}"
+    volumes:
+      - ./Caddyfile.docker:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  webclip-data:
+  caddy-data:
+  caddy-config:

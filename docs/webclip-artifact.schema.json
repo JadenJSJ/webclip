@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WebClip artifact manifest",
+  "description": "Selects the entry point and optional initial metadata for an uploaded WebClip artifact ZIP.",
+  "type": "object",
+  "required": ["version", "entry"],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "entry": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 512
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 16384
+    }
+  },
+  "additionalProperties": true
+}

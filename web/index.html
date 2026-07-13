@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="%WEBCLIP_BASE%" />
+    <style>
+      html, body, #app { min-height: 100%; margin: 0; background: #020617; color: #dbe4f0; }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="preload" href="api/config" as="fetch" fetchpriority="high" />
+    <meta
+      name="description"
+      content="Self-hosted web clipboard for AI agents and cross-device sharing"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="icon.svg" as="image" type="image/svg+xml" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <title>WebClip</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" fetchpriority="high" src="/src/main.ts"></script>
+  </body>
+</html>

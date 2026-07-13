@@ -1,0 +1,4 @@
+{$WEBCLIP_SITE_ADDRESS:http://localhost} {
+	encode zstd gzip
+	reverse_proxy webclip:8080
+}

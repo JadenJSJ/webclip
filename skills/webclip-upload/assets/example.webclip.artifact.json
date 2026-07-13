@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "entry": "site/index.html",
+  "title": "Example artifact",
+  "description": "A multi-file WebClip artifact"
+}

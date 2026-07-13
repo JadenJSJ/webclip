@@ -1,0 +1,11 @@
+.git
+.github
+AGENTS.local.md
+config.json
+data
+dist
+web/node_modules
+web/.vite
+*.db
+*.db-shm
+*.db-wal

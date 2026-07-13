@@ -1,0 +1,29 @@
+# Machine-specific notes and runtime configuration
+AGENTS.local.md
+config.json
+.env
+.env.*
+!.env.example
+
+# Runtime data and local binaries
+data/
+/webclip
+webclip.exe
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend dependencies and tool caches
+web/node_modules/
+web/.svelte-kit/
+web/.vite/
+
+# Editor and operating-system files
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+
+# Release output (the embedded web/dist directory is intentionally committed)
+/dist/

@@ -1,0 +1,17 @@
+services:
+  webclip:
+    image: ghcr.io/jadenjsj/webclip:latest
+    pull_policy: always
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      WEBCLIP_ADDR: ":8080"
+      WEBCLIP_BASE_PATH: "/"
+      WEBCLIP_DATA_DIR: "/data"
+      WEBCLIP_AUTO_UPDATE: "false"
+    volumes:
+      - webclip-data:/data
+
+volumes:
+  webclip-data:
